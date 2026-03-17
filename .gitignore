@@ -1,0 +1,29 @@
+# .NET Core and .NET MAUI
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+.vscode/
+
+# Documents (Personal Information)
+*.pdf
+*.docx
+
+# Mobile specific
+Platforms/Android/obj/
+Platforms/Android/bin/
+Platforms/iOS/obj/
+Platforms/iOS/bin/
+Platforms/MacCatalyst/obj/
+Platforms/MacCatalyst/bin/
+Platforms/Windows/obj/
+Platforms/Windows/bin/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store

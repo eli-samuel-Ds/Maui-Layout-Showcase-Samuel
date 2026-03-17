@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica3_Layouts_Eli_Samuel.MainPage">
+
+    <StackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+        <!-- Título de la app -->
+        <Label Text="Layouts XAML"
+               FontSize="40"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#0078D4"/>
+
+        <Label Text="Práctica 3 - Eli Samuel"
+               FontSize="18"
+               HorizontalOptions="Center"
+               TextColor="Gray"
+               Margin="0,0,0,30"/>
+
+        <!-- Botones del menú -->
+        <Button Text="Calculadora"
+                FontFamily="OpenSansSemibold"
+                FontSize="18"
+                FontAttributes="Bold"
+                BackgroundColor="#5e9188"
+                TextColor="White"
+                Clicked="OnCalculadoraClicked"
+                HeightRequest="60"
+                CornerRadius="10"
+                />
+
+        <Button Text=" Formulario (StackLayout)"
+                FontSize="18"
+                BackgroundColor="#0078D4"
+                TextColor="White"
+                Clicked="OnFormularioClicked"
+                HeightRequest="60"
+                CornerRadius="10"/>
+
+        <Button Text=" Dashboard (Grid)"
+                FontSize="18"
+                BackgroundColor="#16C60C"
+                TextColor="White"
+                Clicked="OnDashboardClicked"
+                HeightRequest="60"
+                CornerRadius="10"/>
+
+        <Button Text=" Galería (FlexLayout)"
+                FontSize="18"
+                BackgroundColor="#FF6B35"
+                TextColor="White"
+                Clicked="OnGaleriaClicked"
+                HeightRequest="60"
+                CornerRadius="10"/>
+        
+    </StackLayout>
+
+</ContentPage>

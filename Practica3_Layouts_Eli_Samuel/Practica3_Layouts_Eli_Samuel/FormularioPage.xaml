@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica3_Layouts_Eli_Samuel.FormularioPage"
+             Title="FormularioPage">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Encabezado -->
+            <Label Text="Registro de Usuario"
+ FontSize="28"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#0078D4"
+ Margin="0,10,0,20"/>
+
+            <!-- Nombre completo -->
+            <Label Text="Nombre Completo"/>
+            <Entry x:Name="entryNombre"
+ Placeholder="Ej: Juan Pérez"/>
+
+            <!-- Email -->
+            <Label Text="Correo Electrónico"/>
+            <Entry x:Name="entryEmail"
+ Placeholder="correo@ejemplo.com"
+ Keyboard="Email"/>
+
+            <!-- Teléfono -->
+            <Label Text="Teléfono"/>
+            <Entry x:Name="entryTelefono"
+ Placeholder="(123) 456-7890"
+ Keyboard="Telephone"
+ MaxLength="15"/>
+
+            <!-- Contraseña -->
+            <Label Text="Contraseña"/>
+            <Entry x:Name="entryPassword"
+ Placeholder="Mínimo 6 caracteres"
+ IsPassword="True"/>
+
+            <!-- Fecha de nacimiento -->
+            <Label Text="Fecha de Nacimiento"/>
+            <DatePicker x:Name="datePicker"
+ MinimumDate="1950-01-01"
+ MaximumDate="2010-12-31"/>
+
+            <!-- País -->
+            <Label Text="País"/>
+            <Picker x:Name="pickerPais">
+                <Picker.Items>
+                    <x:String>República Dominicana</x:String>
+                    <x:String>Estados Unidos</x:String>
+                    <x:String>España</x:String>
+                    <x:String>México</x:String>
+                    <x:String>Colombia</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Switch de términos -->
+            <StackLayout Orientation="Horizontal" Spacing="10">
+                <Switch x:Name="switchTerminos"/>
+                <Label Text="Acepto términos y condiciones"
+ VerticalOptions="Center"/>
+            </StackLayout>
+
+            <!-- Botón de registro -->
+            <Button Text="Registrarse"
+ BackgroundColor="#0078D4"
+ TextColor="White"
+ HeightRequest="50"
+ CornerRadius="10"
+ Margin="0,20,0,0"
+ Clicked="OnRegistrarClicked"/>
+
+            <!-- Label de resultado -->
+            <Label x:Name="labelResultado"
+ FontSize="16"
+ HorizontalOptions="Center"
+ Margin="0,10,0,0"/>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

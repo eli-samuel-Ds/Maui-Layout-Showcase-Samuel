@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica3_Layouts_Eli_Samuel.CaculadoraPage"
+             Title="Calculadora">
+
+    <VerticalStackLayout Spacing="15" Padding="20" VerticalOptions="Center">
+
+        <Border Stroke="Gray" 
+                StrokeThickness="2" 
+                StrokeShape="RoundRectangle 10" 
+                Padding="10"
+                HeightRequest="80"
+                VerticalOptions="Center">
+
+            <Label x:Name="lblResultado" 
+                   Text="0" 
+                   FontSize="40" 
+                   HorizontalTextAlignment="End" 
+                   VerticalTextAlignment="Center"
+                   TextColor="Black"/>
+        </Border>
+
+        <Grid RowDefinitions="*,*,*,*" ColumnDefinitions="*,*,*,*" RowSpacing="10" ColumnSpacing="10">
+
+            <Button Text="7" 
+                Grid.Row="0" 
+                Grid.Column="0" 
+                Clicked="OnNumeroClicked"/>
+            
+            <Button Text="8" 
+                    Grid.Row="0" 
+                    Grid.Column="1" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="9" 
+                    Grid.Row="0" 
+                    Grid.Column="2" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="/" 
+                    Grid.Row="0" 
+                    Grid.Column="3" 
+                    BackgroundColor="Orange" 
+                    Clicked="OnOperadorClicked"/>
+
+            <Button Text="4" 
+                    Grid.Row="1" 
+                    Grid.Column="0" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="5" 
+                    Grid.Row="1" 
+                    Grid.Column="1" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="6" 
+                    Grid.Row="1" 
+                    Grid.Column="2" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="*" 
+                    Grid.Row="1" 
+                    Grid.Column="3" 
+                    BackgroundColor="Orange" 
+                    Clicked="OnOperadorClicked"/>
+            
+            <Button Text="1" 
+                    Grid.Row="2" 
+                    Grid.Column="0" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="2" 
+                    Grid.Row="2" 
+                    Grid.Column="1" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="3" 
+                    Grid.Row="2" 
+                    Grid.Column="2" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="-" 
+                    Grid.Row="2" 
+                    Grid.Column="3" 
+                    BackgroundColor="Orange" 
+                    Clicked="OnOperadorClicked"/>
+            
+
+            <Button Text="C" 
+                    Grid.Row="3" 
+                    Grid.Column="0" 
+                    BackgroundColor="Red" 
+                    Clicked="OnBorrarClicked"/>
+            
+            <Button Text="0" 
+                    Grid.Row="3" 
+                    Grid.Column="1" 
+                    Clicked="OnNumeroClicked"/>
+            
+            <Button Text="=" 
+                    Grid.Row="3" 
+                    Grid.Column="2" 
+                    BackgroundColor="Green" 
+                    Clicked="OnIgualClicked"/>
+
+            <Button Text="+" 
+                    Grid.Row="3" 
+                    Grid.Column="3" 
+                    BackgroundColor="Orange" 
+                    Clicked="OnOperadorClicked"/>
+            
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica3_Layouts_Eli_Samuel.GaleriaPage"
+             Title="GaleriaPage">
+
+    <ScrollView>
+        <StackLayout Padding="15" Spacing="20">
+
+            <!-- Título -->
+            <Label Text="Galería de Colores"
+ FontSize="28"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#0078D4"
+ Margin="0,10,0,10"/>
+
+            <Label Text="FlexLayout con Wrap habilitado"
+ FontSize="16"
+ HorizontalOptions="Center"
+ TextColor="Gray"
+ Margin="0,0,0,10"/>
+
+            <!-- FlexLayout para galería -->
+            <FlexLayout Direction="Row"
+ Wrap="Wrap"
+ JustifyContent="SpaceAround"
+ AlignItems="Start"
+ AlignContent="Start">
+
+                <!-- Item 1 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#0078D4">
+                    <Label Text="Azul"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 2 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#16C60C">
+                    <Label Text="Verde"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 3 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#FF6B35">
+                    <Label Text="Naranja"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 4 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#9C27B0">
+                    <Label Text="Morado"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 5 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#E91E63">
+                    <Label Text="Rosa"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 6 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#00BCD4">
+                    <Label Text="Cyan"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 7 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#FFC107">
+                    <Label Text="Amarillo"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="Black"
+ FontAttributes="Bold"/>
+                </Frame>
+
+                <!-- Item 8 -->
+                <Frame WidthRequest="100"
+ HeightRequest="100"
+ CornerRadius="10"
+ Padding="0"
+ Margin="5"
+ BackgroundColor="#795548">
+                    <Label Text="Café"
+ HorizontalOptions="Center"
+ VerticalOptions="Center"
+ TextColor="White"
+ FontAttributes="Bold"/>
+                </Frame>
+
+            </FlexLayout>
+
+            <!-- Información adicional -->
+            <Frame BackgroundColor="#F5F5F5"
+ CornerRadius="10"
+ Padding="15"
+ Margin="0,20,0,0">
+                <StackLayout Spacing="8">
+                    <Label Text=" FlexLayout Características:"
+ FontAttributes="Bold"
+ FontSize="16"/>
+                    <Label Text="✓ Wrap: Permite múltiples líneas"/>
+                    <Label Text="✓ JustifyContent: Distribución horizontal"/>
+                    <Label Text="✓ AlignItems: Alineación vertical"/>
+                    <Label Text="✓ Responsive: Se adapta al tamaño de pantalla"/>
+                </StackLayout>
+            </Frame>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>

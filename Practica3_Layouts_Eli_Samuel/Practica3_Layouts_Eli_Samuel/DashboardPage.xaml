@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica3_Layouts_Eli_Samuel.DashboardPage"
+             Title="DashboardPage">
+
+    <Grid Padding="15"
+ RowSpacing="15"
+ ColumnSpacing="15"
+ RowDefinitions="Auto,*,*,Auto"
+ ColumnDefinitions="*,*">
+
+        <!-- Fila 0: Título (ocupa 2 columnas) -->
+        <Label Text="Dashboard Estadístico"
+ Grid.Row="0"
+ Grid.Column="0"
+ Grid.ColumnSpan="2"
+ FontSize="28"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#0078D4"
+ Margin="0,10,0,10"/>
+
+        <!-- Fila 1, Columna 0: Usuarios -->
+        <Frame Grid.Row="1"
+ Grid.Column="0"
+ BackgroundColor="#E3F2FD"
+ CornerRadius="15"
+ Padding="20">
+            <StackLayout Spacing="10">
+                <Label Text=" "
+ FontSize="40"
+ HorizontalOptions="Center"/>
+                <Label Text="Usuarios"
+ FontSize="16"
+ HorizontalOptions="Center"
+ TextColor="Gray"/>
+                <Label Text="1,234"
+ FontSize="32"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#0078D4"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Fila 1, Columna 1: Ventas -->
+        <Frame Grid.Row="1"
+ Grid.Column="1"
+ BackgroundColor="#E8F5E9"
+ CornerRadius="15"
+ Padding="20">
+            <StackLayout Spacing="10">
+                <Label Text=" "
+ FontSize="40"
+ HorizontalOptions="Center"/>
+                <Label Text="Ventas"
+ FontSize="16"
+ HorizontalOptions="Center"
+ TextColor="Gray"/>
+                <Label Text="$45,678"
+ FontSize="32"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#16C60C"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Fila 2, Columna 0: Productos -->
+        <Frame Grid.Row="2"
+ Grid.Column="0"
+ BackgroundColor="#FFF3E0"
+ CornerRadius="15"
+ Padding="20">
+            <StackLayout Spacing="10">
+                <Label Text=" "
+ FontSize="40"
+ HorizontalOptions="Center"/>
+                <Label Text="Productos"
+ FontSize="16"
+ HorizontalOptions="Center"
+ TextColor="Gray"/>
+                <Label Text="567"
+ FontSize="32"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#FF6B35"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Fila 2, Columna 1: Pedidos -->
+        <Frame Grid.Row="2"
+ Grid.Column="1"
+ BackgroundColor="#F3E5F5"
+ CornerRadius="15"
+ Padding="20">
+            <StackLayout Spacing="10">
+                <Label Text=" "
+ FontSize="40"
+ HorizontalOptions="Center"/>
+                <Label Text="Pedidos"
+ FontSize="16"
+ HorizontalOptions="Center"
+ TextColor="Gray"/>
+                <Label Text="89"
+ FontSize="32"
+ FontAttributes="Bold"
+ HorizontalOptions="Center"
+ TextColor="#9C27B0"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Fila 3: Botón de actualizar (ocupa 2 columnas) -->
+        <Button Text=" Actualizar Datos"
+ Grid.Row="3"
+ Grid.Column="0"
+ Grid.ColumnSpan="2"
+ BackgroundColor="#0078D4"
+ TextColor="White"
+ FontSize="18"
+ HeightRequest="50"
+ CornerRadius="10"
+ Clicked="OnActualizarClicked"/>
+
+    </Grid>
+
+</ContentPage>
